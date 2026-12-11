@@ -1,12 +1,16 @@
 # static-site-guard
 
+[![guard](https://github.com/susuxuefa/static-site-guard/actions/workflows/guard.yml/badge.svg)](https://github.com/susuxuefa/static-site-guard/actions/workflows/guard.yml)
+
+**English** · [简体中文](README.zh-CN.md)
+
 Six CI guards for hand-maintained static sites — **zero dependencies**, no build step, works on plain HTML/CSS/JS.
 
 Every check here exists because of a real outage on a 2,400-page static site: a stale minified stylesheet nobody noticed, a cache-busting query string that was never bumped, a stray `>` that pushed the whole `<head>` into the body, a nav link pointing at a section id that had been renamed, and an article that existed on two of the three lists that were supposed to describe the site.
 
 None of those break the build. They all ship silently and get found by a reader.
 
-```
+```bash
 npm install -g static-site-guard   # or: npx static-site-guard --config guard.config.json
 ```
 
