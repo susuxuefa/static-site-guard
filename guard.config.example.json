@@ -1,0 +1,54 @@
+{
+  "cssMinPairs": [
+    {
+      "src": "example/assets/style.css",
+      "out": "example/assets/style.min.css"
+    }
+  ],
+  "versionedAssets": [
+    "example/assets/style.min.css",
+    "example/assets/app.js"
+  ],
+  "versionRefFile": "example/index.html",
+  "versionLedger": ".asset-version.json",
+  "htmlFiles": [
+    "example/index.html",
+    "example/articles.html"
+  ],
+  "symbolIgnore": [],
+  "anchorFiles": [
+    {
+      "file": "example/index.html",
+      "anchors": [
+        "intro"
+      ]
+    }
+  ],
+  "listGroups": [
+    {
+      "name": "article lists",
+      "members": [
+        {
+          "file": "example/articles.html",
+          "pattern": "href=\"([^\"]+\\.html)\""
+        },
+        {
+          "file": "example/search-index.json",
+          "pattern": "\"url\"\\s*:\\s*\"([^\"]+)\""
+        },
+        {
+          "file": "example/sitemap.xml",
+          "pattern": "<loc>([^<]+)</loc>"
+        }
+      ]
+    }
+  ],
+  "deadCss": {
+    "css": "example/assets/style.css",
+    "dirs": [
+      "example"
+    ],
+    "prefixes": [],
+    "keep": []
+  }
+}

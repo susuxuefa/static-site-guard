@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+.dsh-project-memory/
+guard.config.json
+.asset-version.json
